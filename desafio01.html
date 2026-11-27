@@ -1,0 +1,157 @@
+HTML
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartão de Visitas | VivaLar</title>
+  <link href="helo.jpeg" rel="stylesheet">
+
+  <style>
+    body {
+      background: #e9e5dc;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      background: #263e35;
+    }
+
+    .cartao {
+      max-width: 850px;
+      margin: 70px auto;
+      background: white;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px #0002;
+    }
+
+    .lateral {
+      background: #315c49;
+      color: white;
+      padding: 45px 30px;
+      text-align: center;
+    }
+
+    /* FOTO DA HELO */
+    .foto {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 35%;
+      margin: 0 auto 20px;
+      border: 4px solid white;
+      box-shadow: 0 4px 12px #0003;
+    }
+
+    .conteudo {
+      padding: 45px;
+    }
+
+    .btn-contato {
+      background: #315c49;
+      color: white;
+      border-radius: 20px;
+      padding: 10px 22px;
+      text-decoration: none;
+      display: inline-block;
+      margin: 5px;
+    }
+
+    .btn-contato:hover {
+      background: #1d3c2d;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">VivaLar Decor</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+        <li class="nav-item"><a class="nav-link active" href="desafio01.html">Desafio 01</a></li>
+        <li class="nav-item"><a class="nav-link" href="desafio02.html">Desafio 02</a></li>
+        <li class="nav-item"><a class="nav-link" href="desafio03.html">Desafio 03</a></li>
+        <li class="nav-item"><a class="nav-link" href="desafio04.html">Desafio 04</a></li>
+        <li class="nav-item"><a class="nav-link" href="desafio05.html">Desafio 05</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="cartao row g-0">
+
+    <div class="col-md-5 lateral d-flex flex-column justify-content-center">
+
+      <img src="helo.jpeg" alt="Foto de Helo Andrade" class="foto">
+
+      <h3 class="fw-bold">Helo Andrade</h3>
+      <p>Consultora de Decoração</p>
+
+      <hr>
+
+      <p class="mb-1">VivaLar Decor</p>
+      <small>Deixe sua casa com a sua personalidade.</small>
+
+    </div>
+
+    <div class="col-md-7 conteudo">
+
+      <span class="text-success fw-bold">SOBRE MIM</span>
+
+      <h2 class="mt-2 fw-bold">Olá, seja bem-vindo!</h2>
+
+      <p class="text-secondary">
+        Sou Helo Andrade e trabalho ajudando pessoas a encontrar
+        produtos e ideias para deixar seus ambientes mais bonitos,
+        confortáveis e organizados.
+      </p>
+
+      <h5 class="fw-bold mt-4">Serviços</h5>
+
+      <ul class="text-secondary">
+        <li>Consultoria de decoração</li>
+        <li>Organização de ambientes</li>
+        <li>Indicação de produtos</li>
+        <li>Atendimento personalizado</li>
+      </ul>
+
+      <h5 class="fw-bold mt-4">Entre em contato</h5>
+
+      <p class="text-secondary">
+        Conheça nossa loja e tire suas dúvidas.
+      </p>
+
+      <a href="https://www.instagram.com/" target="_blank" class="btn-contato">
+        Instagram
+      </a>
+
+      <a href="desafio02.html" class="btn-contato">
+        Ver produtos
+      </a>
+
+      <p class="mt-4 text-secondary small">Campo Largo - PR</p>
+
+    </div>
+  </div>
+</div>
+
+<footer class="text-center py-3 text-secondary">
+  VivaLar Decor • Helo Andrade
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

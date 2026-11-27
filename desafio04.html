@@ -1,0 +1,266 @@
+desafio 4  
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Center Prime | Agendamento</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #edf1f4;
+      font-family: Arial, sans-serif;
+    }
+    .navbar {
+      background: #172b40;
+    }
+    .cabecalho {
+      background: #254765;
+      color: white;
+      padding: 45px 0;
+    }
+    .formulario {
+      background: white;
+      padding: 35px;
+      border-radius: 12px;
+      margin-top: 35px;
+      margin-bottom: 45px;
+      box-shadow: 0 4px 15px #00000010;
+    }
+    .form-label {
+      font-weight: 600;
+      color: #254765;
+    }
+    .form-control, .form-select {
+      padding: 11px;
+    }
+    .titulo-secao {
+      color: #254765;
+      border-bottom: 2px solid #dce5ec;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    .btn-auto {
+      background: #254765;
+      color: white;
+    }
+    .btn-auto:hover {
+      background: #172b40;
+      color: white;
+    }
+    footer {
+      background: #172b40;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">AUTO CENTER PRIME</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Portfólio</a></li>
+        <li class="nav-item"><a class="nav-link" href="desafio01.html">Desafio 01</a></li>
+        <li class="nav-item"><a class="nav-link" href="desafio02.html">Desafio 02</a></li>
+        <li class="nav-item"><a class="nav-link" href="desafio03.html">Desafio 03</a></li>
+        <li class="nav-item"><a class="nav-link active" href="desafio04.html">Desafio 04</a></li>
+        <li class="nav-item"><a class="nav-link" href="desafio05.html">Desafio 05</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="cabecalho text-center">
+  <div class="container">
+    <h1 class="fw-bold">Agendamento de Serviços</h1>
+    <p class="lead mb-0">Auto Center Prime | Cuidando do seu veículo.</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="formulario">
+    <div class="mb-4">
+      <h3 class="fw-bold">Solicitação de atendimento</h3>
+      <p class="text-secondary">Preencha os campos abaixo para agendar seu serviço.</p>
+    </div>
+
+    <form id="formServico" class="needs-validation" novalidate>
+
+      <h5 class="titulo-secao">Dados do cliente</h5>
+
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label" for="nome">Nome completo</label>
+          <input type="text" class="form-control" id="nome" placeholder="Digite seu nome" required>
+          <div class="invalid-feedback">Informe seu nome.</div>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label" for="telefone">Telefone</label>
+          <div class="input-group">
+            <span class="input-group-text">+55</span>
+            <input type="tel" class="form-control" id="telefone" placeholder="41 99999-9999" required>
+            <div class="invalid-feedback">Informe seu telefone.</div>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <label class="form-label" for="email">E-mail</label>
+          <input type="email" class="form-control" id="email" placeholder="seuemail@email.com" required>
+          <div class="invalid-feedback">Digite um e-mail válido.</div>
+        </div>
+      </div>
+
+      <h5 class="titulo-secao mt-5">Informações do veículo</h5>
+
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label" for="veiculo">Modelo do veículo</label>
+          <input type="text" class="form-control" id="veiculo" placeholder="Ex: Volkswagen Gol" required>
+          <div class="invalid-feedback">Informe o veículo.</div>
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label" for="ano">Ano</label>
+          <input type="number" class="form-control" id="ano" placeholder="2022" min="1950" max="2026" required>
+          <div class="invalid-feedback">Informe o ano.</div>
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label" for="placa">Placa</label>
+          <input type="text" class="form-control" id="placa" placeholder="ABC-1234" required>
+          <div class="invalid-feedback">Informe a placa.</div>
+        </div>
+      </div>
+
+      <h5 class="titulo-secao mt-5">Serviço desejado</h5>
+
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label" for="servico">Tipo de serviço</label>
+          <select class="form-select" id="servico" required>
+            <option value="">Escolha uma opção</option>
+            <option>Troca de óleo</option>
+            <option>Alinhamento e balanceamento</option>
+            <option>Revisão geral</option>
+            <option>Manutenção dos freios</option>
+            <option>Diagnóstico do veículo</option>
+          </select>
+          <div class="invalid-feedback">Selecione um serviço.</div>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label" for="data">Data do atendimento</label>
+          <input type="date" class="form-control" id="data" required>
+          <div class="invalid-feedback">Escolha uma data.</div>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label" for="horario">Horário</label>
+          <select class="form-select" id="horario" required>
+            <option value="">Escolha um horário</option>
+            <option>08:00</option>
+            <option>09:00</option>
+            <option>10:00</option>
+            <option>13:00</option>
+            <option>14:00</option>
+            <option>15:00</option>
+            <option>16:00</option>
+          </select>
+          <div class="invalid-feedback">Selecione um horário.</div>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label" for="pagamento">Forma de pagamento</label>
+          <select class="form-select" id="pagamento" required>
+            <option value="">Escolha uma opção</option>
+            <option>Pix</option>
+            <option>Cartão de crédito</option>
+            <option>Cartão de débito</option>
+            <option>Dinheiro</option>
+          </select>
+          <div class="invalid-feedback">Selecione uma forma de pagamento.</div>
+        </div>
+
+        <div class="col-12">
+          <label class="form-label" for="observacao">Observações</label>
+          <textarea class="form-control" id="observacao" rows="3" placeholder="Descreva algum problema ou informação adicional..."></textarea>
+        </div>
+      </div>
+
+      <div class="form-check mt-4">
+        <input class="form-check-input" type="checkbox" id="termos" required>
+        <label class="form-check-label" for="termos">Confirmo que os dados informados estão corretos.</label>
+        <div class="invalid-feedback">É necessário confirmar os dados.</div>
+      </div>
+
+      <div class="mt-4 d-flex gap-2 flex-wrap">
+        <button type="submit" class="btn btn-auto px-4">Enviar agendamento</button>
+        <button type="reset" class="btn btn-outline-secondary px-4">Limpar</button>
+      </div>
+
+      <div id="resultado" class="mt-3"></div>
+    </form>
+  </section>
+</main>
+
+<footer class="text-center py-4">
+  <h5 class="fw-bold">AUTO CENTER PRIME</h5>
+  <small>Agendamento de serviços • Campo Largo - PR</small>
+</footer>
+
+<script>
+  const formulario = document.getElementById("formServico");
+
+  document.getElementById("data").min = new Date().toISOString().split("T")[0];
+
+  formulario.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    if (!formulario.checkValidity()) {
+      event.stopPropagation();
+      formulario.classList.add("was-validated");
+      return;
+    }
+
+    let servicos = JSON.parse(localStorage.getItem("autoCenterServicos")) || [];
+
+    let atendimento = {
+      nome: document.getElementById("nome").value,
+      telefone: document.getElementById("telefone").value,
+      email: document.getElementById("email").value,
+      veiculo: document.getElementById("veiculo").value,
+      ano: document.getElementById("ano").value,
+      placa: document.getElementById("placa").value,
+      servico: document.getElementById("servico").value,
+      data: document.getElementById("data").value,
+      horario: document.getElementById("horario").value,
+      pagamento: document.getElementById("pagamento").value,
+      observacao: document.getElementById("observacao").value,
+      status: "Pendente"
+    };
+
+    servicos.push(atendimento);
+    localStorage.setItem("autoCenterServicos", JSON.stringify(servicos));
+
+    document.getElementById("resultado").innerHTML =
+      '<div class="alert alert-success">Agendamento enviado com sucesso! Aguarde a confirmação do atendimento.</div>';
+
+    formulario.reset();
+    formulario.classList.remove("was-validated");
+  });
+
+  formulario.addEventListener("reset", function() {
+    document.getElementById("resultado").innerHTML = "";
+    formulario.classList.remove("was-validated");
+  });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

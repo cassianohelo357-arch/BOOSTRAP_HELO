@@ -1,0 +1,208 @@
+desafio 2   
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Comercial | TechPoint</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f4f6f8;
+            font-family: Arial, sans-serif;
+            color: #263442;
+        }
+
+        .navbar {
+            background: #202b38;
+        }
+
+        .cabecalho {
+            background: #263849;
+            color: white;
+            padding: 55px 0;
+        }
+
+        .cabecalho h1 {
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        .produto {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            height: 100%;
+            box-shadow: 0 3px 12px #00000012;
+            transition: .2s;
+        }
+
+        .produto:hover {
+            transform: translateY(-5px);
+        }
+
+        .produto img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .produto-conteudo {
+            padding: 20px;
+        }
+
+        .preco {
+            color: #087f8c;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .btn-comprar {
+            background: #087f8c;
+            color: white;
+            border: none;
+        }
+
+        .btn-comprar:hover {
+            background: #06636d;
+            color: white;
+        }
+
+        footer {
+            background: #202b38;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">TECHPOINT</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="desafio01.html">Desafio 01</a></li>
+                <li class="nav-item"><a class="nav-link active" href="desafio02.html">Desafio 02</a></li>
+                <li class="nav-item"><a class="nav-link" href="desafio03.html">Desafio 03</a></li>
+                <li class="nav-item"><a class="nav-link" href="desafio04.html">Desafio 04</a></li>
+                <li class="nav-item"><a class="nav-link" href="desafio05.html">Desafio 05</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="cabecalho text-center">
+    <div class="container">
+        <span class="badge bg-info text-dark mb-3">TECNOLOGIA E INFORMÁTICA</span>
+        <h1>Catálogo TechPoint</h1>
+        <p class="lead mb-0">Produtos para facilitar seu dia a dia.</p>
+    </div>
+</header>
+
+<main class="container py-5" id="produtos">
+
+    <div class="mb-4">
+        <h2 class="fw-bold">Nossos produtos</h2>
+        <p class="text-secondary">Confira algumas opções disponíveis em nossa loja.</p>
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="produto">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700" alt="Fone de ouvido">
+                <div class="produto-conteudo">
+                    <h5 class="fw-bold">Fone Bluetooth</h5>
+                    <p class="text-secondary">Fone sem fio com boa qualidade de som.</p>
+                    <p class="preco">R$ 129,90</p>
+                    <button class="btn btn-comprar w-100" onclick="interesse('Fone Bluetooth')">Tenho interesse</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="produto">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="Relógio inteligente">
+                <div class="produto-conteudo">
+                    <h5 class="fw-bold">Smartwatch</h5>
+                    <p class="text-secondary">Relógio inteligente para acompanhar sua rotina.</p>
+                    <p class="preco">R$ 199,90</p>
+                    <button class="btn btn-comprar w-100" onclick="interesse('Smartwatch')">Tenho interesse</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="produto">
+                <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=700" alt="Câmera digital">
+                <div class="produto-conteudo">
+                    <h5 class="fw-bold">Câmera Digital</h5>
+                    <p class="text-secondary">Ideal para registrar seus melhores momentos.</p>
+                    <p class="preco">R$ 899,90</p>
+                    <button class="btn btn-comprar w-100" onclick="interesse('Câmera Digital')">Tenho interesse</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="produto">
+                <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=700" alt="Teclado de computador">
+                <div class="produto-conteudo">
+                    <h5 class="fw-bold">Teclado Gamer</h5>
+                    <p class="text-secondary">Teclado confortável para jogos e estudos.</p>
+                    <p class="preco">R$ 159,90</p>
+                    <button class="btn btn-comprar w-100" onclick="interesse('Teclado Gamer')">Tenho interesse</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="produto">
+                <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=700" alt="Caixa de som">
+                <div class="produto-conteudo">
+                    <h5 class="fw-bold">Caixa de Som</h5>
+                    <p class="text-secondary">Som para ouvir músicas em qualquer lugar.</p>
+                    <p class="preco">R$ 89,90</p>
+                    <button class="btn btn-comprar w-100" onclick="interesse('Caixa de Som')">Tenho interesse</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="produto">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=700" alt="Cadeira de escritório">
+                <div class="produto-conteudo">
+                    <h5 class="fw-bold">Cadeira de Escritório</h5>
+                    <p class="text-secondary">Mais conforto para estudar e trabalhar.</p>
+                    <p class="preco">R$ 349,90</p>
+                    <button class="btn btn-comprar w-100" onclick="interesse('Cadeira de Escritório')">Tenho interesse</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<footer class="text-center py-4">
+    <h5 class="fw-bold">TECHPOINT</h5>
+    <small>Catálogo comercial • Campo Largo - PR</small>
+    <p class="mb-0 mt-2">Desenvolvido por Helo Andrade</p>
+</footer>
+
+<script>
+    function interesse(produto) {
+        alert("Você demonstrou interesse em: " + produto);
+    }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
